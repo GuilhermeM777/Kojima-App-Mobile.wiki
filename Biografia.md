@@ -77,3 +77,12 @@ A Kojima Productions também expandiu suas operações para outras áreas. Em 20
 
 # Onde Encontrar Hideo Kojima?
 Kojima tem vários lugares onde publica seus trabalhos, sendo em seu próprio instagram aonde posta diaramente sua vida, ou mesmo no site da Kojima Production, onde mostra seus trabalhos e notícias de tudo que está e ainda será feito pela produtora tendo lojas para compra de produtos e até uma área para pode se juntar a empresa. 
+
+## Links
+- https://www.gamedesigning.org/experts/hideo-kojima/
+
+- https://www.kojimaproductions.jp/en/welcome_to_kojima_productions
+
+- https://www.avid.wiki/Kojima_Productions
+
+- The Creative Gene (Livro de Hideo Kojima)
