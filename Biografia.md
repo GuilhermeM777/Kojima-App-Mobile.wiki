@@ -18,7 +18,7 @@ Com o sucesso de "Metal Gear Solid" (1998) para PlayStation, Kojima solidificou 
 Falando sobre suas obras, irei colocar em tópicos cada uma delas.
 
 ## Metal Gear 
-A série Metal Gear é uma das franquias mais importantes da história dos videogames, sendo amplamente creditada como uma das pioneiras no gênero stealth. Criada por Hideo Kojima, a saga teve início em 1987 com o lançamento de Metal Gear para o computador MSX2. A proposta do jogo foi inovadora para a época: ao invés de focar na ação direta, Kojima introduziu a mecânica de furtividade, onde o jogador deveria evitar inimigos ao invés de confrontá-los diretamente. Tendo inicio no Metal Gear lançado para MSX2 em 1987.
+A série Metal Gear é uma das franquias mais importantes da história dos videogames, sendo amplamente creditada como uma das pioneiras no gênero stealth. Criada por Hideo Kojima, a saga teve início em 1987 com o lançamento de Metal Gear para o computador MSX2. A proposta do jogo foi inovadora para a época: ao invés de focar na ação direta, Kojima introduziu a mecânica de furtividade, onde o jogador deveria evitar inimigos ao invés de confrontá-los diretamente. 
 - Metal Gear (1987): Introduziu o personagem Solid Snake e o conceito de "stealth", que se tornaria a assinatura da franquia.
 
 > ![image](https://github.com/user-attachments/assets/b7aeaead-28fe-4880-b3ec-ff7b94eb94bc)
