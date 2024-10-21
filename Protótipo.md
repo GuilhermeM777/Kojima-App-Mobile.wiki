@@ -96,7 +96,7 @@ O ElevatedButton é um botão estilizado no Flutter, e aqui ele serve para alter
 
 ***
 ## Wiki para Classes, Atributos e Métodos
-- <a href="https://github.com/GuilhermeM777/Kojima-App-Mobile/wiki/Classe,-Atributos-e-M%C3%A9todos">
+- <a href="https://github.com/GuilhermeM777/Kojima-App-Mobile.wiki.git">
 ***
 
 ### Link do Prototipo
