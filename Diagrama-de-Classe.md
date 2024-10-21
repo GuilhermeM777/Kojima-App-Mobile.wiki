@@ -12,3 +12,5 @@ Tem alguns atributos como titulo, capa, descricao e videoUrl, titulo vai conter 
 
 ### **Empresa** 
 Tem alguns atributos como titulo, descricao, imagens, titulo vão ser os titulos das descrições dentro da classe, descricao vai as descrições da empresa, imagens vai ter algumas imagens da empresa, tem um metodo de navegacao para navegar dentro da classe.
+
+## **Diagrama de Classe**
