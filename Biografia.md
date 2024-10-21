@@ -61,20 +61,21 @@ Embora tenha recebido elogios por sua originalidade e narrativa, o jogo também 
 ***
 
 ## Snatcher
-.
-.
-.
-
+Snatcher é um jogo produzido pela Konmai, projetado por Hideo Kojima, Keiichiro Toyama, sendo um jogo que conta a história do nosso héroi Gillian Seed que trabalha para a orgazinação policial chamada JUNKERS (Japanese Undercover Neuro-Cinetic Elimination Rangers). Ele está investigando o caso Snatcher, Snatechers são robôs exterminadores, que eliminam pessoas e pegam seu lugar após isso. Snatcher foi o segundo jogo escrito e dirigido por Hideo Kojima, o jogo é em primeira pessoa, o jogador tem que usar os comandos: "Olhar", "Investigar", "Falar", "Perguntar" e "Mover".
+Um fato sobre a produção do jogo foi pelo enorme cansaço no qual o Kojima passou produzindo esse jogo por ser desenvolvido para PC88, nem conhecimento, nem canais de venda, então eles tiveram que começar tudo do zero, o que causou um grande impacto a sua saúde, pelas as palavras dele: "Chegando ao fim do projeto, eu consegui uma úlcera de estômago como Gibson. Porém, foi essa experiência que me trouxe aqui e me fez ser aquilo que me tornei hoje”.
+# 
 > ![Snatcher](https://github.com/user-attachments/assets/7be4e48d-8a2a-476a-97a4-9affe8efbc1e)
 
 ***
 
 ## Policenauts 
-.
-.
-.
+Policenauts é um jogo de aventura cinemático publicado pela Konami e escrito e dirigido por Hideo Kojima, que foi realizado para PC-9821 em 1994. O jogo nunca foi lançado oficialmente para fora do japão, sendo trazido futuramente por fãs.
+Policenauts é um jogo de aventura gráfico, similiar a Snathcer, sendo jogado na maior parte em point and click, alguns momentos o jogador precisa passar por algumas fases com mecânica shooter. 
+Policenauts, assim como Snatcher tem várias referências a filmes.
+A história do jogo se situa em 2010, a humanidade lançou Beyond Coast que é a primeira colonia totalmente funcional, três anos depois, cinco dos melhores oficiais da policia ao redor do mundo foram escolhidos para manter a lei e ordem entre as primeiras gerações de imigrantes do Beyond Coast. 
 > ![Policenauts](https://github.com/user-attachments/assets/50af5a9e-2625-40e5-9c2d-8e924df346a5)
 
+***
 
 # Ruptura com Konami
 Em 2015, Kojima deixou a Konami após divergências internas. Isso aconteceu durante o desenvolvimento de "Metal Gear Solid V: The Phantom Pain", gerando controvérsia e deixando o final do jogo com sensação de inacabado.
@@ -104,3 +105,7 @@ Kojima tem vários lugares onde publica seus trabalhos, sendo em seu próprio in
 - https://www.avid.wiki/Kojima_Productions
 
 - The Creative Gene (Livro de Hideo Kojima)
+
+### Jogos
+- https://www.imdb.com/title/tt0363076/
+- https://metalgear.fandom.com/wiki/Policenauts
