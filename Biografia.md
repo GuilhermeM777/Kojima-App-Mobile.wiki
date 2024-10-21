@@ -58,6 +58,14 @@ Embora tenha recebido elogios por sua originalidade e narrativa, o jogo também 
 
 (Death Stranding de 2019)
 
+## Snatcher
+.
+.
+.
+
+> ![Snatcher](https://github.com/user-attachments/assets/7be4e48d-8a2a-476a-97a4-9affe8efbc1e)
+
+
 # Ruptura com Konami
 Em 2015, Kojima deixou a Konami após divergências internas. Isso aconteceu durante o desenvolvimento de "Metal Gear Solid V: The Phantom Pain", gerando controvérsia e deixando o final do jogo com sensação de inacabado.
 Durante esse período, Kojima também trabalhava em "Silent Hills", um novo jogo da franquia Silent Hill, em parceria com o cineasta Guillermo del Toro e o ator Norman Reedus, mas o projeto foi cancelado após sua saída. O que mais tarde veio a resultar em Death Stranding e a criação da Kojima Productions 
