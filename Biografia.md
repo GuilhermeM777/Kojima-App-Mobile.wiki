@@ -58,12 +58,22 @@ Embora tenha recebido elogios por sua originalidade e narrativa, o jogo também 
 
 (Death Stranding de 2019)
 
+***
+
 ## Snatcher
 .
 .
 .
 
 > ![Snatcher](https://github.com/user-attachments/assets/7be4e48d-8a2a-476a-97a4-9affe8efbc1e)
+
+***
+
+## Policenauts 
+.
+.
+.
+> ![Policenauts](https://github.com/user-attachments/assets/50af5a9e-2625-40e5-9c2d-8e924df346a5)
 
 
 # Ruptura com Konami
