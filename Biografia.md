@@ -25,7 +25,7 @@ A série Metal Gear é uma das franquias mais importantes da história dos video
 
 (Metal Gear de 1987)
 
-- Metal Gear Solid (1998): O lançamento para o PlayStation trouxe gráficos em 3D e uma narrativa cinematográfica profunda. Kojima foi responsável por dirigir e roteirizar o jogo, que misturava temas políticos e filosóficos com uma experiência imersiva e inovadora para o gênero【10】.
+- Metal Gear Solid (1998): O lançamento para o PlayStation trouxe gráficos em 3D e uma narrativa cinematográfica profunda. Kojima foi responsável por dirigir e roteirizar o jogo, que misturava temas políticos e filosóficos com uma experiência imersiva e inovadora para o gênero.
 
 > ![image](https://github.com/user-attachments/assets/e88f13c2-15b2-4ea5-8f66-33f6c4577cda)
 
