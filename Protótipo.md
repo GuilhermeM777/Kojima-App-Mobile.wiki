@@ -94,6 +94,8 @@ O ElevatedButton é um botão estilizado no Flutter, e aqui ele serve para alter
 - SizedBox
 - SingleChildScrollView
 
+(Adicionar campo para colocar um link que leva diretamente para o site da kojima productions)
+
 ***
 ## Wiki para Classes, Atributos e Métodos
 - <a href="https://github.com/GuilhermeM777/Kojima-App-Mobile.wiki.git">
