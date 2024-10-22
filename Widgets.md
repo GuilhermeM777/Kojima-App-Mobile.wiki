@@ -64,7 +64,9 @@
 ![image](https://github.com/user-attachments/assets/ce6098ea-80f6-47ed-b06f-21421dee2875)
 - **_controller.value.isInitialized:** Antes de o vídeo ser exibido, precisamos garantir que ele foi carregado corretamente. Se o valor de isInitialized for verdadeiro, o vídeo será exibido.
 - **AspectRatio:** Este widget garante que o vídeo seja exibido com as proporções corretas (largura e altura). Sem o AspectRatio, o vídeo poderia ser esticado ou distorcido. Aqui, usamos:
+
 ![image](https://github.com/user-attachments/assets/724b0495-2c63-4503-9702-8eb6968d10d2)
+
 Isso ajusta a proporção do vídeo com base em seu tamanho original.
 - **VideoPlayer(_controller):** O próprio widget que exibe o vídeo. Ele precisa do controlador (_controller) para saber o que exibir, por quanto tempo, e como reagir a eventos (como pause ou play).
 - **CircularProgressIndicator:** Se o vídeo ainda não estiver carregado (ou seja, isInitialized for falso), mostramos um indicador de carregamento para informar ao usuário que o vídeo está sendo preparado.
@@ -73,11 +75,14 @@ Isso ajusta a proporção do vídeo com base em seu tamanho original.
 ![image](https://github.com/user-attachments/assets/698a2678-7d30-4210-a4ee-57027ee24f7e)
 - **onPressed:** Esta é a função que será executada quando o botão for pressionado. Aqui, usamos o setState para atualizar o estado do vídeo:
 ![image](https://github.com/user-attachments/assets/19c57e9a-2b9d-482c-8945-7a5394a96905)
+
 Esta linha verifica se o vídeo está sendo reproduzido (isPlaying):
   - Se o vídeo estiver tocando, chamamos a função pause() para pausar o vídeo.
   - Caso contrário, chamamos play() para reproduzir o vídeo.
 - **setState():** Ao chamar setState(), forçamos o Flutter a atualizar a interface, garantindo que o ícone do botão mude de acordo com o estado atual do vídeo (play ou pause).
 - **Icon:** O botão tem um ícone que muda conforme o estado do vídeo:
+
 ![image](https://github.com/user-attachments/assets/d4a186d9-5965-46f5-8823-8e76da702a66)
+
   - Se o vídeo estiver sendo reproduzido, o ícone será Icons.pause.
   - Se o vídeo estiver pausado, o ícone será Icons.play_arrow.
