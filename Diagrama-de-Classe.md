@@ -15,4 +15,4 @@ Tem alguns atributos como titulo, descricao, imagens, titulo vão ser os titulos
 
 ## **Diagrama de Classe**
 
-![image](https://github.com/user-attachments/assets/2536107c-2d9b-4d8c-830d-9b3b6d62fbf3)
+> ![image](https://github.com/user-attachments/assets/a77108cc-c2d3-4587-9fba-ba3d80d980cb)
