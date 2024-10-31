@@ -70,7 +70,11 @@ _(Guilherme Matos de Oliveira)_
 (Matheus Seabra Mazucato)
 
 ## Tela Jogos
-(Guilherme Matos de Oliveira)
+![image](https://github.com/user-attachments/assets/2bc25636-b212-465f-a371-deafcbc76530)
+
+- **Classe Jogo**
+
+_(Guilherme Matos de Oliveira)_
 
 ## Tela Empresa
 (Matheus Seabra Mazucato)
