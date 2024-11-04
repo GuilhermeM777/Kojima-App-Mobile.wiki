@@ -73,6 +73,7 @@ _(Guilherme Matos de Oliveira)_
 ![image](https://github.com/user-attachments/assets/2bc25636-b212-465f-a371-deafcbc76530)
 
 - **Classe Jogo**
+
 ![image](https://github.com/user-attachments/assets/34868963-b068-4faa-b0f9-84a8427776e5)
 
 A classe Jogo é um modelo de dados que define como armazenar as informações de cada jogo.
