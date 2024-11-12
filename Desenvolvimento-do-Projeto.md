@@ -137,6 +137,84 @@ Exibido logo abaixo da imagem, centralizado, com uma fonte branca e estilo negri
 _(Guilherme Matos de Oliveira)_
 
 ## Tela Empresa
+![image](https://github.com/user-attachments/assets/9b3186be-75ba-49bf-9de6-7aeef7399435)
+![image](https://github.com/user-attachments/assets/2cf9c784-1327-4ee2-a14d-8a26e7e6b03e)
+
+***
+**Classe Empresa**
+
+![image](https://github.com/user-attachments/assets/b08e5a01-c761-4120-bade-faeeb3440a69)
+
+A classe Empresa é um modelo de dados para armazenar informações sobre empresas.
+
+Cada instância de Empresa possui três propriedades:
+
+ - nome: o nome da empresa.
+ - descricao: uma breve descrição sobre a empresa.
+ - img: o caminho para a imagem que representa a empresa.
+
+Construtor: Empresa() inicializa essas propriedades com dados específicos.
+
+***
+![image](https://github.com/user-attachments/assets/9cf735f2-8131-4545-998d-742d1b74f1fa)
+
+
+empresa é uma lista de objetos do tipo Empresa, contendo todos os dados necessários para exibir cada empresa na tela. Cada entrada na lista representa uma empresa com suas propriedades (nome, descricao, img).
+
+***
+
+![image](https://github.com/user-attachments/assets/cee144f9-7c7e-4ed5-ba31-92e3955ed421)
+
+**Scaffold e AppBar**
+
+*  Scaffold: É o contêiner principal da tela, organizando o layout geral.<br>
+*  AppBar: Define o título “Empresa” ao centro, com a cor de fonte preta.<br>
+*  Botão de voltar: Ícone de seta que retorna para a tela anterior, utilizando Navigator.pop(context).<br>
+*  Cor de fundo: Um tom de marrom escuro (Color(0xff5a1e06)) estiliza a AppBar.<br>
+
+***
+
+![image](https://github.com/user-attachments/assets/c3807e92-6323-4338-81ec-d0dbd039c2b0)
+
+Stack e Imagem de Fundo
+
+* Stack: Permite sobrepor widgets. Neste caso, é usada para posicionar uma imagem de fundo abaixo do ListView.builder.<br>
+* Imagem de Fundo: O Positioned.fill cobre toda a tela, ajustando a imagem com BoxFit.cover para preencher a tela completamente.<br>
+
+***
+
+![image](https://github.com/user-attachments/assets/4be40701-63ef-4bc7-b5cd-e38d9f5f9e5c)
+
+* O ListView.builder gera uma lista de widgets com base na quantidade de elementos em empresa<br>
+
+***
+
+![image](https://github.com/user-attachments/assets/3a3fc21d-e8cb-449d-884f-8e914457b1c0)
+
+**Imagem da Empresa**
+
+* Container: Envolve a imagem com bordas arredondadas e uma borda preta.<br>
+* ClipRRect: Aplica um efeito de bordas arredondadas à imagem.<br>
+
+***
+
+![image](https://github.com/user-attachments/assets/faa7204c-1226-49c9-a05c-817f5a7f8ca1)
+
+**Nome da Empresa**
+
+* Exibido logo abaixo da imagem, centralizado, em fonte branca e negrito.
+
+***
+
+![image](https://github.com/user-attachments/assets/4dc2f44c-5481-4136-a05f-be8942f7f492)
+
+
+**Descrição da Empresa**
+
+* Container: Exibe a descrição com um fundo cinza escuro (Colors.grey[800])<br>
+* O texto é justificado, proporcionando uma leitura mais clara.<br>
+
+
 (Matheus Seabra Mazucato)
 
 ## Vídeo do Aplicativo
