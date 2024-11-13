@@ -67,6 +67,61 @@ A BottomNavigationBar contém ícones e rótulos para cada item do menu. O fundo
 _(Guilherme Matos de Oliveira)_
 
 ## Tela Biografia
+
+**
+**Classe Biogragia**
+
+![image](https://github.com/user-attachments/assets/08fc8a4b-6cca-414e-a5ef-fbe1f5c85e5f)
+
+Classe Biografia: Define a estrutura de dados para armazenar informações da biografia, com as propriedades nome, descricao e imagem.
+**
+**Lista**
+![image](https://github.com/user-attachments/assets/b9822dfc-43e9-4f99-9b30-0dd70e2497b5)
+
+
+Contém uma lista de objetos do tipo Biografia, com dados que representam diferentes momentos e realizações na vida de Kojima. Cada objeto possui:
+* nome: o título da seção biográfica.
+* imagem: o caminho para a imagem associada ao evento.
+* descricao: um texto descritivo com informações sobre o momento ou conquista do Kojima.
+**
+
+![image](https://github.com/user-attachments/assets/10f7cc2f-56ad-42ce-b5df-6a5244f945ef)
+
+* Scaffold: É o contêiner principal da tela, que define a estrutura e o layout.
+* AppBar: Título centralizado "Biografia", com fundo marrom escuro (Color(0xff5a1e06)).
+Botão de voltar (leading), que retorna o usuário à tela anterior.
+* Stack: Organiza os widgets de fundo e lista.
+* Imagem de Fundo: Ocupa toda a tela com Positioned.fill e BoxFit.cover usando a imagem fundomenu.png.
+**
+
+![image](https://github.com/user-attachments/assets/49399dc1-cd6b-432d-b0cb-0e5fc903e6c0)
+
+* ListView.builder: Gera uma lista de widgets com base nos itens da lista biografia.
+
+**
+
+ ![image](https://github.com/user-attachments/assets/7e03aa11-21bf-4fa7-a636-5112e781ce2b)
+
+ * *  Cada item inclui:
+   * * Imagem:Exibida dentro de um Container com bordas arredondadas e uma borda preta para destaque. A imagem é cortada em um retângulo arredondado (ClipRRect).
+
+**
+
+![image](https://github.com/user-attachments/assets/7cd2043a-3e67-4b27-9526-d857d32a55c1)
+
+   * * Nome: Exibe o título de cada seção biográfica com uma fonte branca, tamanho 24 e negrito.
+
+
+**
+
+![image](https://github.com/user-attachments/assets/1e1ff37f-c0d8-433b-bffa-a9b91c65822e)
+
+   * * Descrição: Exibida em um Container com fundo cinza escuro (Colors.grey[800]) e bordas arredondadas.
+ Texto justificado para melhor leitura, com estilo de fonte branco e tamanho 16.
+
+
+
+
 (Matheus Seabra Mazucato)
 
 ## Tela Jogos
