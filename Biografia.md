@@ -1,5 +1,5 @@
 # Biografia de Hideo Kojima 
-Aqui estará armazenada a biografia de Hideo Kojimo (Contando suas obras e sua função nelas e fontes de onde acompanhar o mesmo). 
+Aqui estará armazenada a biografia de Hideo Kojima (Contando suas obras e sua função nelas e fontes de onde acompanhar o mesmo). 
 
 # Descrição
 Hideo Kojima é um renomado designer, diretor e produtor de videogames japonês, conhecido principalmente por sua abordagem cinematográfica nos jogos. 
